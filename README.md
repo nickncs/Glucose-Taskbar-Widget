@@ -30,5 +30,5 @@ I suggest x offset 240, y offset 0, widget width 154.
 ## Limitations and safety
 if you think readings are not making sense check the Juggluco app and take a manual reading, dont take what the app says as the end all, don't be stupid.
 
-hope this helps
-Nick
+hope this helps.
+Nick.
