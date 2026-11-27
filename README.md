@@ -12,6 +12,8 @@ Being someone that works at my computer having my glucose level at a quick glanc
 4. If Juggluco or a compatible endpoint requires it, enter the API secret. The app sends it as both `API-SECRET` and `Authorization: Bearer ...`.
 5. Allow inbound access to the Juggluco web server port in the phone/PC network firewall as appropriate. Prefer a trusted private LAN; do not expose the phone web server directly to the public internet.
 
+Suggested to use the 'Automaticity find Juggluco if its IP changes' for if you leave hte house and come back and your phone IP changes it should auto-find it again but this can be a problem if there are more then one person in the house that are transmitting Juggluco data.
+
 ## Discord Rich Presence setup
 
 Discord requires a numeric Application ID to identify the activity. Creating one is free and does not give this widget access to the Discord account:
